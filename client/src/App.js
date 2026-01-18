@@ -22,3 +22,4 @@ function App() {
 
 export default App;
 // connected ats api
+// history page
