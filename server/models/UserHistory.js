@@ -30,3 +30,4 @@ const userHistorySchema = new mongoose.Schema(
 );
 
 module.exports = mongoose.model('UserHistory', userHistorySchema);
+// save history
