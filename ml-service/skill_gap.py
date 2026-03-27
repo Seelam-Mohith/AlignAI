@@ -153,3 +153,4 @@ class SkillGapAnalyzer:
         except Exception as e:
             raise Exception(f"Skill Gap Analysis Error: {str(e)}")
 # use skills db
+# regex fallback
