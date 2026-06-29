@@ -110,4 +110,3 @@ function ATSChecker() {
 }
 
 export default ATSChecker;
-// missing keywords

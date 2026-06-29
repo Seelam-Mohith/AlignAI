@@ -125,4 +125,3 @@ function SkillGapAnalyzer() {
 }
 
 export default SkillGapAnalyzer;
-// bugfix

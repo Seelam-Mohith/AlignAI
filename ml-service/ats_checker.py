@@ -291,6 +291,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-# ats scoring helpers
-# scoring module
-# layout handling

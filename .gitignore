@@ -63,5 +63,3 @@ Thumbs.db
 # Testing
 coverage/
 .nyc_output/
-# temp ignore
-# tmp
